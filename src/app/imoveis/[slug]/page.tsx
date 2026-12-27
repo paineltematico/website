@@ -47,16 +47,16 @@ export default async function ImovelPage({ params }: Props) {
   const imovel = await getImovel(slug)
   if (!imovel) notFound()
 
-  let angariador: { nome: string; role: string } | null = null
+  let angariador: { nome: string } | null = null
 
   if (imovel.angariador_id) {
     const { data } = await supabaseAdmin
       .from('admin_users')
-      .select('nome, role')
+      .select('nome')
       .eq('id', imovel.angariador_id)
       .single()
     if (data) {
-      angariador = { nome: data.nome as string, role: data.role as string }
+      angariador = { nome: data.nome as string }
     }
   }
 

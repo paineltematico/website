@@ -26,7 +26,6 @@ function useVisible(th = 0.12) {
 
 interface Angariador {
   nome: string
-  role: string
 }
 
 export default function ImovelLuxury({ imovel, angariador }: { imovel: Imovel; angariador?: Angariador | null }) {
@@ -461,7 +460,7 @@ export default function ImovelLuxury({ imovel, angariador }: { imovel: Imovel; a
               {/* Info */}
               <div className="flex-1">
                 <h3 className="font-serif font-bold text-xl sm:text-2xl text-white mb-1">{angariador.nome}</h3>
-                <p className="text-[10px] uppercase tracking-[0.2em] mb-5" style={{ color: GOLD, opacity: 0.7 }}>{angariador.role}</p>
+                <p className="text-[10px] uppercase tracking-[0.2em] mb-5" style={{ color: GOLD, opacity: 0.7 }}>Painel Temático</p>
 
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a href="https://wa.me/351913440800"
