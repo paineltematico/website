@@ -36,7 +36,7 @@ export default async function ProjetoPage({ params }: Props) {
     { data: testemunhosData },
   ] = await Promise.all([
     supabase.from('unidades').select('*').eq('projeto_id', projeto.id).order('ordem'),
-    supabase.from('atualizacoes_obra').select('*').eq('projeto_id', projeto.id).eq('publicado', true).order('data_atualizacao', { ascending: false }).order('percentagem_conclusao', { ascending: false }).limit(12),
+    supabase.from('atualizacoes_obra').select('*').eq('projeto_id', projeto.id).eq('publicado', true).order('data_atualizacao', { ascending: false }).order('percentagem_conclusao', { ascending: false }).limit(50),
     supabase.from('testemunhos').select('*').eq('projeto_id', projeto.id).eq('publicado', true).order('ordem').limit(6),
   ])
 
