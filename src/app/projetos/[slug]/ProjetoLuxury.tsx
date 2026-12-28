@@ -533,7 +533,7 @@ export default function ProjetoLuxury({
                       <div className="flex items-start justify-between gap-4 mb-2">
                         <h3 className="font-serif font-semibold text-white/80 text-lg">{a.titulo}</h3>
                         <span className="text-xs opacity-25 whitespace-nowrap flex-shrink-0">
-                          {new Intl.DateTimeFormat('pt-PT', { day: '2-digit', month: 'long' }).format(new Date(a.data_atualizacao))}
+                          {new Intl.DateTimeFormat('pt-PT', { day: '2-digit', month: '2-digit', year: 'numeric' }).format(new Date(a.data_atualizacao))}
                         </span>
                       </div>
                       {a.fase && <p className="text-xs uppercase tracking-[0.15em] mb-2" style={{ color: G, opacity: 0.5 }}>{a.fase}</p>}

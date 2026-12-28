@@ -11,9 +11,11 @@ Cada entrada resume **o que mudou**, **porquê** e **o que ficou pendente** (sob
 - **Evolução da obra** — com várias fases na mesma data, a página mostrava a primeira (Merelim: 10 % em vez de 62 %). A ordem passa a desempatar pela percentagem.
 - **Links dos projetos no WhatsApp** — a imagem de partilha passa a ser a versão reduzida pelo próprio site (menos de 500 KB); as originais têm até 3,5 MB e não apareciam. O nome da empresa deixa de vir repetido no título.
 - **Página do imóvel** — por baixo do nome do responsável aparece "Painel Temático" em vez do perfil interno.
+- **Timeline de Merelim** — quatro fases novas (até 88 %), gralhas corrigidas e datas reais nas fases antigas.
+- **Evolução da obra** — a página mostra até 50 fases (eram 12) e a data passa a incluir o ano.
 
 ### Pendente
-- Merelim: acrescentar a fase atual da obra, com a data e a percentagem do dia.
+- Merelim: acrescentar as próximas fases à medida que a obra avança.
 
 ---
 
