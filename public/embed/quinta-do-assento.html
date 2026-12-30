@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quinta do Assento, o filme</title>
+<style>
+html,body{margin:0;height:100%;background:#000}
+video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+</style>
+</head>
+<body>
+<video controls playsinline preload="metadata" poster="/embed/quinta-do-assento/capa.jpg" aria-label="Filme da Quinta do Assento, 1 minuto e 21 segundos, com som">
+<source src="/embed/quinta-do-assento/filme-1080.mp4" type='video/mp4; codecs="hvc1.1.2.L150.80, mp4a.40.2"'>
+<source src="/embed/quinta-do-assento/filme-720.mp4" type='video/mp4; codecs="avc1.640029, mp4a.40.2"'>
+</video>
+<script>
+// Alguns navegadores dizem que abrem o ficheiro mais nítido e depois falham: nesse caso passa para o outro.
+{
+  const v = document.querySelector('video'), outro = '/embed/quinta-do-assento/filme-720.mp4';
+  v.addEventListener('error', () => {
+    if (v.src.endsWith(outro)) return;
+    const t = v.currentTime, tocava = !v.paused;
+    v.src = outro;
+    v.currentTime = t;
+    if (tocava) v.play().catch(() => {});
+  });
+}
+</script>
+</body>
+</html>
