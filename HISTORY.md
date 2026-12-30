@@ -5,6 +5,17 @@ Cada entrada resume **o que mudou**, **porquê** e **o que ficou pendente** (sob
 
 ---
 
+## Sessão — 2026-12-30 (topo em vídeo)
+
+### Feito
+- **Vídeo de topo da Quinta do Assento** — 20 segundos, sem som e em repetição, em `public/images/quinta-do-assento/`.
+- **Topo dos projetos** — sombra mais leve por cima da imagem, em todos os projetos; a imagem de topo aparece enquanto o vídeo carrega.
+
+### Pendente
+- Associar o vídeo de topo ao projeto, para aparecer na página.
+
+---
+
 ## Sessão — 2026-12-30 (imagens)
 
 ### Feito
