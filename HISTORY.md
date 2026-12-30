@@ -5,6 +5,16 @@ Cada entrada resume **o que mudou**, **porquê** e **o que ficou pendente** (sob
 
 ---
 
+## Sessão — 2026-12-30 (imagens)
+
+### Feito
+- **Imagens da Quinta do Assento** — nove imagens (capa, topo e 01–07) em `public/images/quinta-do-assento/`.
+
+### Pendente
+- Associar as imagens ao projeto, para aparecerem na página.
+
+---
+
 ## Sessão — 2026-12-30
 
 ### Feito
