@@ -166,12 +166,12 @@ export default function ProjetoLuxury({
       <section className="relative overflow-hidden" style={{ height: '100svh', minHeight: 600 }}>
         {/* media */}
         {heroMedia
-          ? <video src={heroMedia} autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" />
+          ? <video src={heroMedia} poster={heroImg ?? undefined} autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover" />
           : heroImg
             ? <div ref={bgRef} className="absolute will-change-transform"
                 style={{ inset: '-30% 0', backgroundImage: `url(${heroImg})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
             : <div className="absolute inset-0" style={{ background: 'linear-gradient(135deg,#1F3F44 0%,#0a0a0a 100%)' }} />}
-        <div className="absolute inset-0" style={{ background: 'linear-gradient(to top,rgba(7,16,15,0.97) 0%,rgba(7,16,15,0.25) 45%,rgba(7,16,15,0.88) 100%)' }} />
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(to top,rgba(7,16,15,0.97) 0%,rgba(7,16,15,0.25) 45%,rgba(7,16,15,0.35) 100%)' }} />
 
         {/* content */}
         <div className="absolute inset-0 flex flex-col justify-end px-4 sm:px-8 md:px-14 pb-10 sm:pb-16 pt-24">
